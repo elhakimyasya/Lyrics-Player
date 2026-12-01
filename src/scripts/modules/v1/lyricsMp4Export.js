@@ -591,7 +591,6 @@ const renderVideoFile = async (exportInputs, videoCandidate, directoryHandle) =>
                 const mainSeconds = timelineSeconds - exportInputs.introDurationSeconds;
                 const isFirstMainFrame = !hasRenderedMainFrame;
                 if (isFirstMainFrame) {
-                    lyricsSettings.state.backgroundOpacity = lyricsSettings.rendering.fade.backgroundMaximumOpacity;
                     hasRenderedMainFrame = true;
                 }
                 if (backgroundVideoElement) {
